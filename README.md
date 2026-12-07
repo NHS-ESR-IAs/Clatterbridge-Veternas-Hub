@@ -15,12 +15,10 @@ A standalone web application and ESR signposting portlet providing information a
 ├── launcher-liferay.txt            # Plain text copy of launcher-liferay.html
 ├── portlet.html                    # Original legacy ESR portlet (updated & preserved for reference)
 ├── Sources/                        # Source email requests and policy documents
-│   ├── Armed Forces ESR page .eml
-│   ├── Re- Armed Forces ESR page .eml
-│   └── QP3636_Special Leave Policy.pdf
+│   └── archive/                    # Processed source emails and policies
 └── assets/                         # Local assets & award logos
     ├── Veterans.jpg                # Veterans banner & logo image
-    ├── QP3636_Special Leave Policy.pdf # Special Leave Policy PDF
+    ├── QP15908_Armed Forces Community Policy.pdf # Armed Forces Community Policy PDF
     ├── award_logo_1.png            # Award recognition logo 1
     └── award_logo_2.png            # Award recognition logo 2
 ```
@@ -34,14 +32,14 @@ Due to ESR's discontinuation of custom JavaScript execution in portal portlets, 
 ### Key Features:
 - **Preserved NHS Styling**: Modern NHS color palette (`#005eb8`, `#0072c6`, `#41B6E6`, `#ffb81c`), responsive grid, and clean sidebar navigation.
 - **Updated Content & Policies**:
-  - **Special Leave Policy (QP3636 / HR04 v4.3)**: Replaces former reservist policy PDF while a dedicated Armed Forces policy is in development.
+  - **Armed Forces Community Policy (QP15908 / HR41 v1.0)**: Standalone Trust Armed Forces Community Policy covering veterans, service leavers, reservists, CFAVs, and military families.
   - **Armed Forces Health Training (Module 1)**: Integrated regional VCHA trainer program information with direct access link.
   - **Armed Forces Staff Network**: Dedicated section with monthly meeting information and contact details for Network Chair Simon Glazebrook.
   - **Award Logos**: Displays the Trust's Armed Forces award recognition logos.
 - **Deep-linking & History Support**:
   - `#Vet_LP` &mdash; Welcome & Overview
   - `#Vet_Status` &mdash; Recording Veteran Status in ESR
-  - `#Vet_Policy` &mdash; Special Leave Policy
+  - `#Vet_Policy` &mdash; Armed Forces Community Policy
   - `#Vet_SCT` &mdash; Armed Forces Health Training (Module 1)
   - `#Vet_StaffNetwork` &mdash; Armed Forces Staff Network
   - `#Vet_AFC` &mdash; Armed Forces Covenant & Defence Employer Recognition Scheme (ERS)
